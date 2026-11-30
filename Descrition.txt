@@ -1,0 +1,27 @@
+// Name          : S.Manoj Sai
+// Date          : 30/09/26
+// Project       : MP3 Tag Reader & Editor
+// Description   :  // MP3 Tag Reader is a software application that reads and displays ID3 tag information from MP3 files.
+
+                    // validate() -> Validates all command line arguments provided by the user.
+
+                    // view() -> Displays MP3 tag details such as song name, artist, album, year, composer, genre, and comments.
+
+                    // edit() -> Modifies MP3 tag details including song name, artist, album, year, composer, genre, and comments.
+
+                    // frame_mode() -> Returns the appropriate frame header based on the given command line argument.
+
+
+// Sample Input  : ./a.out -v song.mp3 -> For viewing the details
+//                 ./a.out -e -t Newname song.mp3 -> For editing the details in the mp3 file
+// Sample Output : 
+// ================================================================================================
+//                                         MP3 TAG INFORMATION
+// ================================================================================================
+// Song Name     : 
+// Artists Name  : 
+// Album Name    : 
+// Song Year     : 
+// Genre         : 
+// Comment       : 
+// ===============================================================================================
